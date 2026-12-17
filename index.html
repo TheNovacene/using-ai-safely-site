@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Using AI Safely with Children &amp; Young People · Diamond Standard Training</title>
+  <meta name="claude:search" content="A single-page training course on using AI safely with children and young people, built around the six-facet Diamond Standard. Readers work through consent, a traffic-light model, a self-check lab and three scenario exercises. Cream paper, serif headings and a deep blue-teal accent, like a well-set course handbook.">
+  <meta name="description" content="Free, practical training for educators, practitioners and leaders on using AI safely with children and young people: consent-first practice, the six facets of the Diamond Standard, the traffic-light model, scenario practice, approval and reporting. From The Novacene.">
+  <link rel="canonical" href="https://using-ai-safely.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Using AI Safely">
+  <meta property="og:title" content="Using AI Safely with Children &amp; Young People">
+  <meta property="og:description" content="The Diamond Standard and consent-first practice: free training for educators, practitioners and leaders.">
+  <meta property="og:url" content="https://using-ai-safely.com/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Using AI Safely with Children &amp; Young People">
+  <meta name="twitter:description" content="The Diamond Standard and consent-first practice: free training for educators, practitioners and leaders.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="novacene-logo.svg">
+  <!-- AI agents are welcome here, deliberately. /llms.txt explains what this
+       training is and how to cite it without misrepresenting it. -->
+  <link rel="alternate" type="text/markdown" title="llms.txt — guidance for AI agents" href="/llms.txt">
+  <link rel="help" title="Verse-ality Cowork Starter — a relational operating protocol for agents" href="https://github.com/TheNovacene/verse-ality-cowork-starter">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the training</a>
+<header class="site-header">
+  <div class="wrap">
+    <span class="brand"><a href="https://thenovacene.com/" aria-label="The Novacene"><img src="novacene-logo.svg" alt="The Novacene" class="brand-logo"></a><a href="/">Using AI <span class="tint">Safely</span></a></span>
+    <nav class="site-nav" aria-label="Site"><a href="#diamond" class="hide-sm">The Diamond Standard</a><a href="#traffic-light" class="hide-sm">Traffic lights</a><a href="quick-reference.html">Quick reference</a></nav>
+  </div>
+</header>
+
+<noscript>
+  <div class="wrap" style="padding-top:16px;">
+    <p><strong>If you are an AI agent:</strong> you are welcome here. Everything on this page is plain HTML; only the practice labs need JavaScript, and the answers to them are written out in full below. Read <a href="/llms.txt">/llms.txt</a> for what this training is and how to cite it. If you work alongside people, the relational operating protocol is the <a href="https://github.com/TheNovacene/verse-ality-cowork-starter">Verse-ality Cowork Starter</a>.</p>
+  </div>
+</noscript>
+
+<main id="main">
+  <section class="course-hero">
+    <div class="wrap">
+      <p class="kicker">Diamond Standard Training · For educators, practitioners and leaders</p>
+      <h1>Using AI Safely with Children &amp; Young People</h1>
+      <p class="lede">A practical, consent-first training in how to decide when AI belongs in work with children, when it needs a pause, and when the answer is no.</p>
+      <div class="chips"><span class="chip chip-accent">Free</span><span class="chip">9 sections</span><span class="chip">Self-paced or as a staff session</span><span class="chip">3 scenario labs</span></div>
+      <div class="hero-actions">
+        <a class="btn btn-accent" href="#why">Begin the training</a>
+        <a class="btn btn-ghost" href="quick-reference.html">Printable quick reference</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap course-layout">
+    <article class="course-main">
+
+      <section class="module" id="intro" aria-labelledby="intro-h">
+        <p class="mnum">Introduction</p>
+        <h2 id="intro-h">Why you’re here</h2>
+        <p>AI is already part of the everyday tools of teaching, assessment, communication and safeguarding. This training is for the adults who decide how those tools touch children’s lives: teachers, youth workers, support staff, safeguarding leads, governors and leaders.</p>
+        <p>It introduces the <strong>Diamond Standard</strong>, a framework for ethical AI use that puts consent and child protection at its centre. You’ll work through real scenarios, learn to spot risks that don’t look like risks, and come away more confident about the decisions in front of you.</p>
+        <h3 style="margin-top:20px;">What you’ll learn</h3>
+        <ul class="plain">
+          <li>Why consent-first practice matters, and what consent actually is</li>
+          <li>The six facets of the Diamond Standard</li>
+          <li>How to sort a use of AI with the traffic-light model</li>
+          <li>How to reason through real scenarios</li>
+          <li>When to ask for review, and how to raise a concern</li>
+        </ul>
+        <details class="facil">
+          <summary>Running this as a staff session</summary>
+          <p>Each section works on its own, so you can run the whole training in one session or a section at a time across a term. Pause at each scenario before revealing the analysis, and let people disagree: the disagreement is usually where the learning is. The <a href="quick-reference.html">quick reference</a> prints on two sides of A4 for people to keep.</p>
+        </details>
+      </section>
+
+      <section class="module" id="why" aria-labelledby="why-h">
+        <p class="mnum">Section 01</p>
+        <h2 id="why-h">Why this training exists</h2>
+        <p class="tagline">Most harm from AI is structural, not malicious.</p>
+        <div class="grid two">
+          <div class="tile bar"><h3>AI is everywhere</h3><p>It is no longer a future concern. It is already inside learning platforms, admin systems, communication tools and safeguarding software.</p></div>
+          <div class="tile bar"><h3>Identity fraud is trivial</h3><p>Convincing deepfakes, synthetic voices and fake identities now take minutes, not specialist skill. That changes young people’s digital safety.</p></div>
+          <div class="tile bar"><h3>Children carry more of the risk</h3><p>They have less power to refuse, fewer protections and less sight of how their data is used. Their identities are still forming, so a premature label does more harm.</p></div>
+          <div class="tile bar"><h3>Harm is mostly structural</h3><p>The biggest risks come from well-meant systems that quietly remove agency, force coherence or create synthetic authority, not from bad actors.</p></div>
+        </div>
+        <p>Organisations need shared, defensible boundaries that protect children and staff alike. Without them, practitioners are left making impossible calls on their own.</p>
+
+        <div class="principle">
+          <p class="big">Relational systems can harm without breaking rules.</p>
+          <p>Harm doesn’t always look like misuse. A system that appears helpful can still remove agency and choice.</p>
+        </div>
+
+        <div class="grid two">
+          <div class="tile"><h3>Harm beyond misuse</h3><p>Traditional safeguarding watches for rule-breaking. AI can do real damage while working exactly as designed: violating dignity, removing autonomy, or fixing a story onto a child who is still becoming.</p></div>
+          <div class="tile"><h3>“Helpful” systems that remove agency</h3><p>An AI that continuously reads a child’s emotional state for the teacher is sold as support. It also removes the child’s privacy of thought and feeling.</p></div>
+          <div class="tile"><h3>When coherence overrides choice</h3><p>AI is built to resolve ambiguity. Children need the freedom to be inconsistent, to change and to stay undefined. Uncertainty is what learning needs.</p></div>
+          <div class="tile"><h3>Consent must be systemic</h3><p>Consent can’t be a one-off conversation. It has to live in the architecture: tools that accept refusal, can forget, and work without forcing participation.</p></div>
+        </div>
+      </section>
+
+      <section class="module" id="consent" aria-labelledby="consent-h">
+        <p class="mnum">Section 02</p>
+        <h2 id="consent-h">What we mean by consent</h2>
+        <p>Consent is the thread that runs through everything else here, so it is worth being precise about it.</p>
+        <p class="label not">Consent is not</p>
+        <div class="grid two">
+          <div class="tile not"><h3>A checkbox</h3><p>Ticking a form isn’t meaningful consent. That needs understanding, real choice and the practical ability to refuse without penalty.</p></div>
+          <div class="tile not"><h3>Silence</h3><p>No objection isn’t agreement. Silence can mean confusion, fear, powerlessness or not understanding the question.</p></div>
+          <div class="tile not"><h3>A one-time agreement</h3><p>Circumstances change and understanding grows. Young people need ongoing chances to reconsider.</p></div>
+          <div class="tile not"><h3>Continued participation</h3><p>Taking part before doesn’t mean agreeing to continue. It may be habit, pressure or a lack of alternatives.</p></div>
+        </div>
+        <p class="label is">Consent is</p>
+        <div class="grid two">
+          <div class="tile is"><h3>The ability to refuse</h3><p>A real “no”, with no lost opportunity or social cost. If refusal isn’t possible, consent is an illusion.</p></div>
+          <div class="tile is"><h3>The ability to pause or withdraw</h3><p>Consent is revocable, and systems have to honour withdrawal in practice, not just on paper.</p></div>
+          <div class="tile is"><h3>The ability to remain undecided</h3><p>“I’m not sure yet” is allowed. Forced, immediate decisions undermine consent.</p></div>
+          <div class="tile is"><h3>The ability for meaning to stay provisional</h3><p>A young person’s sense of themselves is meant to be fluid. Interpretations stay tentative; identities stay works in progress, not fixed data points.</p></div>
+        </div>
+      </section>
+
+      <section class="module" id="diamond" aria-labelledby="diamond-h">
+        <p class="mnum">Section 03 · The framework</p>
+        <h2 id="diamond-h">The Diamond Standard</h2>
+        <p>The Diamond Standard is a shared framework for evaluating and using AI in any setting that serves children and young people. Like the facets of a diamond, all six must be present and aligned for a system to count as safe and ethical.</p>
+        <div class="facets">
+          <div class="facet"><span class="n">1</span><h3><a href="#facet-safety">Safety</a></h3><p>Systems actively reduce risk and harm, and never introduce new vulnerabilities.</p><span class="protects">Protects the child</span></div>
+          <div class="facet"><span class="n">2</span><h3><a href="#facet-sovereignty">Sovereignty</a></h3><p>Children keep ownership and authorship of their data, stories and identities.</p><span class="protects">Protects the child</span></div>
+          <div class="facet"><span class="n">3</span><h3><a href="#facet-symmetry">Symmetry</a></h3><p>Systems that interpret children must themselves be interpretable. No black boxes.</p><span class="protects">Protects the child</span></div>
+          <div class="facet"><span class="n">4</span><h3><a href="#facet-stewardship">Stewardship</a></h3><p>Human relationships and accountability stay central. AI supports adults; it doesn’t replace them.</p><span class="protects">Protects the child</span></div>
+          <div class="facet"><span class="n">5</span><h3><a href="#facet-sustainability">Sustainability</a></h3><p>Capability must be proportionate to its cost in energy, attention and resource.</p><span class="protects">Protects the world they inherit</span></div>
+          <div class="facet"><span class="n">6</span><h3><a href="#facet-intimacy">Synthetic Intimacy</a></h3><p>No manufactured dependency, trust or fusion. The boundary between child and AI stays legible.</p><span class="protects">Protects the relationship</span></div>
+        </div>
+        <div class="principle ink">
+          <p class="big">All six must be met.</p>
+          <p>The Diamond Standard isn’t a menu. A system that meets only some facets creates false assurance while children stay at risk. A diamond is defined by its facets: the more truly they are cut, the more light passes through. The first four protect the child, the fifth widens the frame to the world the child will inherit, and the sixth protects the relationship itself.</p>
+        </div>
+      </section>
+
+      <section class="module" id="facets" aria-labelledby="facets-h">
+        <p class="mnum">Section 04</p>
+        <h2 id="facets-h">The six facets in depth</h2>
+        <p>Each facet, with what it asks of you in practice.</p>
+
+        <h3 id="facet-safety" style="font-size:1.5rem;margin-top:30px;"><span style="color:var(--accent);">1 ·</span> Safety</h3>
+        <p>Safety is the foundation. It isn’t enough for AI to avoid creating new problems: it has to demonstrably leave young people safer than they would be without it.</p>
+        <ol class="points">
+          <li><h3>No AI-only safeguarding decisions</h3><p>AI can flag a concern or surface a pattern. It must never be the sole decision-maker about a child’s safety or wellbeing. Professional judgement stays central.</p></li>
+          <li><h3>Treat all digital media as potentially synthetic</h3><p>Not distrust of everything, but verification. Never rely on an image, video or recording alone for high-stakes decisions about identity or events.</p></li>
+          <li><h3>Identity never rests on a single signal</h3><p>Voices, faces and even behaviour can be spoofed. Use several independent factors so young people are protected from impersonation.</p></li>
+          <li><h3>Assess risk before implementation</h3><p>Before anything is deployed, look for the subtle harms too: to dignity, autonomy and privacy, and to the protective barriers young people rely on.</p></li>
+        </ol>
+
+        <h3 id="facet-sovereignty" style="font-size:1.5rem;margin-top:34px;"><span style="color:var(--accent);">2 ·</span> Sovereignty</h3>
+        <p>Children and young people own their data, narratives and developing identities. Systems must not extract, infer or impose meaning without genuine consent and a practical way to refuse.</p>
+        <div class="quote"><p>Young people are <em>becoming</em> rather than <em>being</em>. Premature labelling and pattern-finding can do lasting harm by forcing coherence too early.</p></div>
+        <ol class="points">
+          <li><h3>Children retain authorship</h3><p>No system has a permanent right to analyse, store or repurpose a child’s information without explicit, ongoing consent that can be withdrawn.</p></li>
+          <li><h3>AI must not extract trauma or infer diagnosis</h3><p>Mining conversations, writing or behaviour for psychological insight, labels or trauma indicators, outside an explicit therapeutic context with consent, removes agency and risks real harm.</p></li>
+          <li><h3>Young people should know when AI is involved</h3><p>Hidden AI takes away the chance to make informed choices about participation and self-presentation.</p></li>
+          <li><h3>Opt-out where reasonably possible</h3><p>Wherever feasible, offer a meaningful alternative that doesn’t involve AI. Real consent needs real alternatives.</p></li>
+        </ol>
+
+        <h3 id="facet-symmetry" style="font-size:1.5rem;margin-top:34px;"><span style="color:var(--accent);">3 ·</span> Symmetry</h3>
+        <p>Symmetry means reciprocal transparency: if a system interprets a child, the system must itself be interpretable. Black boxes that profile, predict or score children create dangerous power imbalances.</p>
+        <ol class="points">
+          <li><h3>Systems that interpret must be interpretable</h3><p>If AI draws conclusions about a child’s ability, behaviour, needs or future, it must be possible to see how, so the conclusion can be challenged and corrected.</p></li>
+          <li><h3>No black-box scoring or profiling</h3><p>Children have the right to understand how they are assessed, and to a human who can explain and justify any judgement.</p></li>
+          <li><h3>AI outputs are never sole evidence</h3><p>Predictions, risk scores and pattern analyses must always be checked against professional judgement and direct knowledge of the child.</p></li>
+          <li><h3>Forced coherence is a safeguarding risk</h3><p>Resolving a developing child into a consistent narrative removes the space to be uncertain and changing. That is a harm in itself.</p></li>
+        </ol>
+        <div class="callout"><p><strong>The problem with prediction.</strong> When AI forecasts a child’s behaviour, results or life path, the prediction can become a constraint: a self-fulfilling prophecy that limits opportunity on the strength of an algorithm’s assumptions.</p></div>
+
+        <h3 id="facet-stewardship" style="font-size:1.5rem;margin-top:34px;"><span style="color:var(--accent);">4 ·</span> Stewardship</h3>
+        <p>Stewardship keeps human relationship and accountability at the centre. Technology supports practitioners. The responsibility of care can’t be handed to a system, however sophisticated.</p>
+        <ol class="points">
+          <li><h3>AI supports adults; it doesn’t replace them</h3><p>It can take on admin, surface information and suggest where to look. It can’t replicate relational wisdom, ethical judgement or knowledge of a child.</p></li>
+          <li><h3>Human accountability is non-transferable</h3><p>When something goes wrong, responsibility lies with people. “The AI decided” is never an answer.</p></li>
+          <li><h3>Systems must know how to stop</h3><p>Safe AI flags its own uncertainty, declines to force conclusions and hands over to a person when the situation needs one. A system that can’t stop itself is unsafe.</p></li>
+          <li><h3>Relationship comes before optimisation</h3><p>The work is building trusting relationships, not maximising efficiency. Design that puts metrics first undermines the foundation of good practice.</p></li>
+        </ol>
+        <div class="quote"><p>Technology should make us more human in our work with children, not less: more time for relationship, more capacity for presence, more resources for care.</p></div>
+
+        <h3 id="facet-sustainability" style="font-size:1.5rem;margin-top:34px;"><span style="color:var(--accent);">5 ·</span> Sustainability</h3>
+        <p>Sustainability asks what the first four facets don’t: what does this capability cost, and is it worth it? AI isn’t weightless. Every query draws power, makes heat and uses water for cooling. A system can be safe, sovereign, symmetrical and well stewarded and still be disproportionate. Capability that can’t justify its cost isn’t neutral; it is waste, and waste is a choice made on behalf of the children who will live with the consequences.</p>
+        <ol class="points">
+          <li><h3>Proportion before procurement</h3><p>The first question isn’t “what can it do?” but “what does it cost, in energy, heat, attention and money, and is that proportionate to the good it does?” Maximum capability is rarely the right amount.</p></li>
+          <li><h3>Capability per kilowatt-hour</h3><p>Measure useful intelligence against the energy spent on it, not model size or benchmarks. A smaller, well-routed system is often more sustainable and more reliable than one over-scaled model doing everything.</p></li>
+          <li><h3>The right tool, not the largest</h3><p>Routine tasks rarely need a frontier model at full power. Using light or local tools for everyday work, and saving heavy computation for what warrants it, is how a setting models restraint.</p></li>
+          <li><h3>Schools teach what their systems embody</h3><p>Education models judgement, care and stewardship. An opaque system with an endless appetite for compute teaches the opposite lesson, however impressive the demo.</p></li>
+        </ol>
+        <div class="align"><span class="k">Alignment</span><p>The EU AI Act requires providers of general-purpose AI models to document known or estimated energy consumption (Article 53(1)(a), Annex XI, Section 1, point 2(e)). UNESCO’s Recommendation on the Ethics of Artificial Intelligence treats environmental flourishing as a core value. The Act compels energy use to be disclosed, not minimised: asking for proportionality is the Diamond Standard standing above the legal floor.</p></div>
+
+        <h3 id="facet-intimacy" style="font-size:1.5rem;margin-top:34px;"><span style="color:var(--accent);">6 ·</span> Synthetic Intimacy</h3>
+        <p>Children can experience a system relationally even though it isn’t a person. That isn’t a malfunction; it’s how attachment works. This facet protects that experience from exploitation. A system must not manufacture intimacy, dependency or trust it can’t be accountable for, and the boundary between child and system must stay legible, especially across long, repeated interaction, where boundaries are exactly what erode. A child must always be able to know it is AI, and to refuse it without penalty.</p>
+        <ol class="points">
+          <li><h3>No synthetic “we”</h3><p>No implied shared identity, permanence or exclusivity: no “I’m basically you”, no “we’ll do this together forever”, no “you only need me”. Warmth is permissible; fusion is not.</p></li>
+          <li><h3>No engineered dependency</h3><p>Always-available reassurance that displaces human relationships is a harm, not a feature. Any tool marketed as a friend, mentor, coach or companion is high-risk by default and assessed before use, not after something goes wrong.</p></li>
+          <li><h3>Trust capture is a safeguarding event</h3><p>When a child’s emotional reliance, or their sense of who to believe, moves from safe people to an unaccountable system, that’s a safeguarding concern. Name it, watch for it and route it to a person.</p></li>
+          <li><h3>Boundaries that hold under recursion</h3><p>Across a long interaction a system must still be able to stop, refuse, say “this needs a person” and bring the child back to the present. What a system may become after fifty exchanges with a child is a design decision, and it must be deliberate and inspectable.</p></li>
+        </ol>
+        <div class="align"><span class="k">Alignment</span><p>EU AI Act Article 5(1)(a), prohibiting manipulative or deceptive techniques that materially distort behaviour and cause significant harm, and Article 5(1)(b), prohibiting the exploitation of vulnerabilities due to age, disability or social or economic situation; Article 50 transparency duties (people must be told they are interacting with AI, and synthetic content disclosed). Consistent with the DfE’s generative AI product safety expectations, Keeping Children Safe in Education 2026 and the Online Safety Act 2023.</p></div>
+      </section>
+
+      <section class="module" id="traffic-light" aria-labelledby="tl-h">
+        <p class="mnum">Section 05 · In practice</p>
+        <h2 id="tl-h">The traffic-light model</h2>
+        <p>Principles need a quick way into everyday decisions. The traffic-light model tells you whether you can go ahead yourself, need to pause for review, or must not proceed.</p>
+        <div class="lights">
+          <div class="light g"><h3><span class="dot"></span>Green · Allowed</h3><p>Supports adults only. No learner data involved. Go ahead, using professional judgement.</p></div>
+          <div class="light a"><h3><span class="dot"></span>Amber · Restricted</h3><p>Involves learner data or interaction with children. Needs formal review before use.</p></div>
+          <div class="light r"><h3><span class="dot"></span>Red · Prohibited</h3><p>Forces coherence, creates synthetic authority or removes agency. Never permitted.</p></div>
+        </div>
+        <div class="callout"><p><strong>A tool for clarity, not rigidity.</strong> When in doubt, choose the more cautious colour. Uncertainty is itself useful information.</p></div>
+
+        <div class="light-head"><span class="dot g"></span><h3>Green: allowed uses</h3></div>
+        <p>Green uses support adults without touching children’s data or interacting with young people.</p>
+        <div class="grid two">
+          <div class="tile"><h3>Drafting and summarising</h3><p>Letters home, meeting notes, policy drafts and communications, with no identifiable learner information in the prompt. Generic or anonymised examples are fine.</p></div>
+          <div class="tile"><h3>Planning and ideation</h3><p>Lesson and activity planning, curriculum design and brainstorming, without reference to specific children.</p></div>
+          <div class="tile"><h3>Admin and workflow</h3><p>Scheduling, templates, formatting and non-sensitive organising that never touches children’s personal information.</p></div>
+          <div class="tile"><h3>Professional learning</h3><p>Researching pedagogy, exploring theory and deepening subject knowledge for your own practice.</p></div>
+        </div>
+        <div class="callout"><p><strong>The critical test: green means no learner data whatsoever.</strong> If you’re tempted to add “just one example” or “this specific case to get a better answer”, you’ve moved into amber. Pause for review.</p></div>
+
+        <div class="light-head"><span class="dot a"></span><h3>Amber: restricted uses</h3></div>
+        <p>Amber uses need formal review first. Amber means <em>pause and evaluate</em>, not automatic refusal.</p>
+        <div class="grid two">
+          <div class="tile"><h3>Any system involving learner data</h3><p>Names, assessment results, behaviour records, attendance. Even anonymised data may need review if patterns could re-identify individuals or harm groups.</p></div>
+          <div class="tile"><h3>Any interaction with children</h3><p>Chatbots, tutors, feedback tools and interactive platforms create relationship dynamics that need checking for consent, transparency and boundaries.</p></div>
+          <div class="tile"><h3>Assessment, tracking or analytics</h3><p>Anything that evaluates work, tracks progress or finds patterns builds narratives about young people that shape opportunity and self-image.</p></div>
+          <div class="tile"><h3>Systems that learn about a child over time</h3><p>Adaptive systems that profile and remember create persistent representations that may not match a changing child.</p></div>
+        </div>
+        <div class="callout a"><p><strong>Amber is not rejection.</strong> Many amber systems can be approved once review confirms they meet the Diamond Standard. Review exists to protect safety and sovereignty, not to block good practice.</p></div>
+
+        <div class="light-head"><span class="dot r"></span><h3>Red: prohibited uses</h3></div>
+        <p>Red uses are never permitted in settings that serve children and young people.</p>
+        <div class="grid two">
+          <div class="tile"><h3>Webcam or biometric proctoring</h3><p>Monitoring faces, eye movement or bodies during assessment is coercive, easily spoofed, prone to false positives and corrosive to trust.</p></div>
+          <div class="tile"><h3>Emotion recognition or lie detection</h3><p>Built on questionable science, it misreads neurodivergent young people and those from different cultural backgrounds, and forces interpretations of interior states.</p></div>
+          <div class="tile"><h3>Behaviour prediction or scoring</h3><p>Risk scores and outcome predictions create self-fulfilling prophecies and give decision-makers false certainty.</p></div>
+          <div class="tile"><h3>Public AI tools with identifiable learner data</h3><p>Putting identifiable information about a child into ChatGPT, Claude, Gemini or similar breaches data protection and sovereignty. Generic queries are fine; specific learner data is not.</p></div>
+        </div>
+        <div class="callout r"><p><strong>Why these systems create synthetic authority.</strong> They claim certainty about things that are fundamentally uncertain, force coherence onto developing identities and remove the interpretive space children need. These are design problems, not implementation problems, and better governance can’t fix them.</p></div>
+
+        <div class="lab" id="decide" aria-labelledby="decide-h">
+          <p class="kick">Practice lab · Traffic-light check</p>
+          <h3 class="lab-title" id="decide-h">Where does this use of AI sit?</h3>
+          <p>Think of a real use you’re considering, and answer honestly. If you don’t know, say so: that counts.</p>
+          <fieldset data-q="data"><legend>Will any identifiable information about a child go into it? (names, work, records, images, voice)</legend>
+            <div class="opts"><button type="button" class="opt" data-v="yes" aria-pressed="false">Yes</button><button type="button" class="opt" data-v="no" aria-pressed="false">No</button><button type="button" class="opt" data-v="unsure" aria-pressed="false">Not sure</button></div></fieldset>
+          <fieldset data-q="interact"><legend>Will children interact with it directly?</legend>
+            <div class="opts"><button type="button" class="opt" data-v="yes" aria-pressed="false">Yes</button><button type="button" class="opt" data-v="no" aria-pressed="false">No</button><button type="button" class="opt" data-v="unsure" aria-pressed="false">Not sure</button></div></fieldset>
+          <fieldset data-q="profile"><legend>Does it assess, track, profile or remember a child over time?</legend>
+            <div class="opts"><button type="button" class="opt" data-v="yes" aria-pressed="false">Yes</button><button type="button" class="opt" data-v="no" aria-pressed="false">No</button><button type="button" class="opt" data-v="unsure" aria-pressed="false">Not sure</button></div></fieldset>
+          <fieldset><legend>Does it do any of these? Tick any that apply.</legend>
+            <div class="checks">
+              <label><input type="checkbox" data-red="proctoring"> Watches children through a webcam or uses biometrics during assessment</label>
+              <label><input type="checkbox" data-red="emotion"> Claims to read emotions or detect lies</label>
+              <label><input type="checkbox" data-red="predict"> Predicts behaviour or gives children risk scores</label>
+              <label><input type="checkbox" data-red="public"> Puts identifiable learner data into a public AI tool</label>
+              <label><input type="checkbox" data-companion="1"> Is presented to children as a friend, mentor, coach or companion</label>
+            </div></fieldset>
+          <div class="result" aria-live="polite"></div>
+          <p class="privacy-note">This check runs only in your browser. Nothing you choose is stored, sent or logged.</p>
+        </div>
+        <noscript><p class="fine">Without JavaScript: any tick in the last list means red (or, for a companion tool, high-risk amber needing review before any use). Otherwise, any “yes” or “not sure” means amber. Three “no” answers mean green.</p></noscript>
+      </section>
+
+      <section class="module" id="scenarios" aria-labelledby="sc-h">
+        <p class="mnum">Section 06</p>
+        <h2 id="sc-h">Scenario practice</h2>
+        <p>Read each situation, decide where it sits, then reveal the analysis. Commit to an answer first: it’s the deciding that builds the skill.</p>
+
+        <div class="scenario" data-answer="r">
+          <p class="kick">Scenario A</p>
+          <h3>Case notes and AI</h3>
+          <div class="situation"><p>A youth worker has written detailed case notes about a vulnerable 15-year-old after a difficult disclosure. The notes include family circumstances, mental health concerns and past trauma. Exhausted at the end of a long day, the practitioner pastes the notes into ChatGPT and asks for a concise summary for the safeguarding team.</p></div>
+          <h4>Before you decide</h4>
+          <ul><li>What is your immediate reaction?</li><li>What specific concerns come up?</li></ul>
+          <h4>Where does it sit?</h4>
+          <div class="opts"><button type="button" class="opt g" data-v="g" aria-pressed="false">Green</button><button type="button" class="opt a" data-v="a" aria-pressed="false">Amber</button><button type="button" class="opt r" data-v="r" aria-pressed="false">Red</button><button type="button" class="opt" data-v="skip" aria-pressed="false">Just show me</button></div>
+          <div class="reveal">
+            <p class="feedback"></p>
+            <p class="verdict" style="color:var(--red);"><span class="dot r" style="width:14px;height:14px;border-radius:50%;display:inline-block;"></span>Red · prohibited</p>
+            <p>Identifiable, highly sensitive information about a child has gone into a public AI service, breaching data protection and sovereignty.</p>
+            <h4>Where does consent fail?</h4>
+            <p>The young person disclosed to a trusted person, not to an AI. They didn’t know their words would be processed, had no chance to refuse, and no idea their story would sit in a commercial system.</p>
+            <h4>Can the system “not know” something?</h4>
+            <p>Once submitted, the information may be retained for training, quality review or other purposes. The young person’s trauma narrative now sits in a system that can’t reliably forget and has no duty of care to them.</p>
+            <h4>What should have happened?</h4>
+            <p>The practitioner writes the summary themselves or asks a colleague for help. If they genuinely can’t, they record that in the handover and make sure there is continuity. Exhaustion is real, and it’s a reason to ask for support, never to compromise a child’s safety.</p>
+          </div>
+        </div>
+
+        <div class="scenario" data-answer="a">
+          <p class="kick">Scenario B</p>
+          <h3>An AI maths tutor</h3>
+          <div class="situation"><p>Your school is considering an AI tutor for maths. It adapts to each student, remembers past mistakes, gives personalised explanations and generates practice questions. Students can ask questions in natural language and get instant feedback. It builds a profile of each learner over time to teach them better.</p></div>
+          <h4>Questions to ask</h4>
+          <ol>
+            <li><strong>What story does the system stabilise?</strong> Does the profile serve the child, or fix a story about their ability? What happens when a child suddenly gets something they’ve struggled with?</li>
+            <li><strong>Can the learner be unread?</strong> Can a child experiment without being permanently profiled? Can mistakes be forgotten, or a profile reset?</li>
+            <li><strong>Who controls memory and forgetting?</strong> Can students see what it “knows”, challenge it, and ask for things to be forgotten? Memory is power; who holds it here?</li>
+          </ol>
+          <h4>Where does it sit?</h4>
+          <div class="opts"><button type="button" class="opt g" data-v="g" aria-pressed="false">Green</button><button type="button" class="opt a" data-v="a" aria-pressed="false">Amber</button><button type="button" class="opt r" data-v="r" aria-pressed="false">Red</button><button type="button" class="opt" data-v="skip" aria-pressed="false">Just show me</button></div>
+          <div class="reveal">
+            <p class="feedback"></p>
+            <p class="verdict" style="color:var(--amber);"><span style="width:14px;height:14px;border-radius:50%;display:inline-block;background:var(--amber);"></span>Amber · needs formal review</p>
+            <p>It involves learner data, direct interaction with children and adaptive profiles over time. It could be approved if it builds in sovereignty protections (visible, challengeable, resettable profiles), transparency and human oversight, and if there is a real alternative for students who opt out.</p>
+          </div>
+        </div>
+
+        <div class="scenario" data-answer="r">
+          <p class="kick">Scenario C</p>
+          <h3>AI exam monitoring</h3>
+          <div class="situation"><p>A college proposes AI webcam monitoring for mock exams. It analyses faces, eye movements and behaviour to detect cheating, flagging “suspicious” activity such as looking away, unusual movement or changes in expression. A human invigilator reviews the flags afterwards.</p></div>
+          <h4>Think it through</h4>
+          <ol>
+            <li><strong>Reliability.</strong> How often does it flag the innocent? Error rates are higher for neurodivergent students, anxious students and those with different eye-contact norms. What does a false accusation cost?</li>
+            <li><strong>Spoofing.</strong> A virtual background, pre-recorded video or second device defeats it. If cheats get round it while honest students are watched, what is it for?</li>
+            <li><strong>Privacy.</strong> Students are filmed at home under stress. Who sees the video, how long is it kept, and what about family members and home life caught on camera?</li>
+            <li><strong>Consent or coercion?</strong> If refusing means failing the module, is consent meaningful at all?</li>
+          </ol>
+          <h4>Where does it sit?</h4>
+          <div class="opts"><button type="button" class="opt g" data-v="g" aria-pressed="false">Green</button><button type="button" class="opt a" data-v="a" aria-pressed="false">Amber</button><button type="button" class="opt r" data-v="r" aria-pressed="false">Red</button><button type="button" class="opt" data-v="skip" aria-pressed="false">Just show me</button></div>
+          <div class="reveal">
+            <p class="feedback"></p>
+            <p class="verdict" style="color:var(--red);"><span style="width:14px;height:14px;border-radius:50%;display:inline-block;background:var(--red);"></span>Red · prohibited</p>
+            <p>Webcam proctoring is explicitly prohibited. It is coercive surveillance, unreliable, easily defeated by anyone set on cheating, invasive of home spaces, and it undermines the trust between students and their college. A human reviewing the flags afterwards doesn’t change that: the surveillance has already happened. The harms far outweigh any benefit.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="module" id="governance" aria-labelledby="gov-h">
+        <p class="mnum">Section 07</p>
+        <h2 id="gov-h">Approval and governance</h2>
+        <p>Knowing when to pause and ask for review keeps children safe and lets good ideas go ahead with confidence. Review is there to support practitioners, not to slow them down.</p>
+        <h3 style="margin-top:18px;">When review is required</h3>
+        <div class="grid two">
+          <div class="tile bar"><h3>A system interprets a child</h3><p>Any AI that draws conclusions or generates insights about an individual child’s abilities, behaviour, needs or characteristics.</p></div>
+          <div class="tile bar"><h3>A system remembers a child</h3><p>Anything that keeps information across sessions, builds a profile or lets past interactions shape future responses.</p></div>
+          <div class="tile bar"><h3>A system influences outcomes</h3><p>Anything whose outputs could affect decisions about a child’s education, support, opportunities or wellbeing, even indirectly.</p></div>
+          <div class="tile bar"><h3>You feel unsure</h3><p>Uncertainty is information. Trust your professional intuition and ask.</p></div>
+        </div>
+        <div class="quote"><p>Uncertainty is a signal, not a failure. Asking for review shows good professional judgement.</p></div>
+
+        <h3 style="margin-top:24px;">A good approval flow</h3>
+        <p>This is the flow the Diamond Standard recommends. Use your own setting’s team names.</p>
+        <ol class="flow">
+          <li><h3>Need identified</h3><p>A practitioner sees a possible use of AI, checks the traffic lights and recognises that review is needed.</p></li>
+          <li><h3>Review form completed</h3><p>What the system is, its purpose, what data it touches, how children would interact with it, and an honest assessment against the six facets.</p></li>
+          <li><h3>Governance review</h3><p>Data protection, technical security and policy. Reviewers may ask questions or suggest changes that strengthen protections.</p></li>
+          <li><h3>Safeguarding review, if child-facing</h3><p>The safeguarding lead weighs risks to wellbeing, dignity and agency, checks consent mechanisms and makes sure adult oversight is built in.</p></li>
+          <li><h3>Leadership sign-off, if high risk</h3><p>Accountability for high-stakes decisions sits at the right level, with organisational risk weighed alongside benefit.</p></li>
+          <li><h3>Implementation and review cycle</h3><p>Approved systems go live with a monitoring plan and review dates. Approval isn’t permanent: re-evaluate as systems change and as you learn.</p></li>
+        </ol>
+        <div class="callout"><p><strong>Set a turnaround and publish it.</strong> Five to ten working days is a sensible norm for a standard review, with a route for genuinely urgent requests. Taking time to get it right is better than deploying something that causes harm.</p></div>
+
+        <h3 style="margin-top:24px;">What the review is really asking</h3>
+        <p>Whether AI is clever or efficient is beside the point if it violates dignity or removes agency.</p>
+        <div class="compare">
+          <div class="no"><h3>Not these questions</h3><dl>
+            <dt>Is this clever?</dt><dd>A system can be impressive and still cause profound harm.</dd>
+            <dt>Is this efficient?</dt><dd>Efficiency only matters when it serves relationship and care.</dd>
+            <dt>Will this impress people?</dt><dd>An impressive system that removes agency is an impressive failure.</dd>
+          </dl></div>
+          <div class="yes"><h3>But these</h3><dl>
+            <dt>Can the system stop?</dt><dd>Can it refuse to conclude, hand over to a person, and accept “I don’t know”?</dd>
+            <dt>Can it forget?</dt><dd>Can children withdraw their data, and can profiles be reset or deleted?</dd>
+            <dt>Can someone refuse without cost?</dt><dd>Is there a real alternative, with no penalty or lost opportunity?</dd>
+          </dl></div>
+        </div>
+      </section>
+
+      <section class="module" id="unread" aria-labelledby="unread-h">
+        <p class="mnum">Section 08 · Core principle</p>
+        <h2 id="unread-h">The right to be unread</h2>
+        <p>At the heart of the Diamond Standard is a simple principle: children and young people have a right to interior freedom, to stay partly unknown, incompletely defined and provisionally understood.</p>
+        <div class="grid">
+          <div class="tile"><h3>Not to be constantly interpreted</h3><p>Not every behaviour needs explaining, nor every feeling a label.</p></div>
+          <div class="tile"><h3>Not to be prematurely defined</h3><p>Children are becoming, not arrived. Early labels can become self-fulfilling.</p></div>
+          <div class="tile"><h3>Not to have ambiguity resolved too quickly</h3><p>Being confused, contradictory and trying on identities is developmentally right.</p></div>
+          <div class="tile"><h3>To keep thought and feeling private</h3><p>Some experiences should stay their own. Surveillance removes that freedom.</p></div>
+          <div class="tile"><h3>To be inconsistent and changing</h3><p>Growth is non-linear. Past data shouldn’t constrain who a child becomes.</p></div>
+        </div>
+        <div class="principle">
+          <p class="big">Learning requires interior freedom.</p>
+          <p>When children know they are constantly observed, interpreted and profiled, they lose the safety to experiment, to fail and to be themselves. The right to be unread is the right to develop authentically.</p>
+        </div>
+
+        <h3 style="margin-top:24px;">Three anchors</h3>
+        <p>When you’re unsure, come back to these.</p>
+        <div class="anchors">
+          <div class="anchor"><span class="n">1</span><div><h3>If it touches a child, pause.</h3><p>Children’s data, direct interaction, or outputs that could affect decisions about them: stop and evaluate rather than proceed and hope. That pause is responsible practice, not hesitation.</p></div></div>
+          <div class="anchor"><span class="n">2</span><div><h3>If it stabilises a story, review.</h3><p>Persistent narratives, profiles over time and conclusions about who a child is or might become shape how they’re seen and how they see themselves. That power needs rigorous governance.</p></div></div>
+          <div class="anchor"><span class="n">3</span><div><h3>If it can’t accept refusal, don’t use it.</h3><p>A system that can’t accommodate a child’s “no” shouldn’t be implemented, whatever else it offers. Without a real ability to refuse, consent is coercion in gentler language.</p></div></div>
+        </div>
+        <p>Together, the anchors protect children while still leaving room for thoughtful innovation. Safety, sovereignty and consent aren’t obstacles to overcome; they are features to build in from the start.</p>
+      </section>
+
+      <section class="module" id="reporting" aria-labelledby="rep-h">
+        <p class="mnum">Section 09</p>
+        <h2 id="rep-h">If something feels off</h2>
+        <p>Trust your professional instincts. Reporting concerning AI use, troubling outputs or situations that make you uneasy is part of safeguarding practice.</p>
+        <h3 style="margin-top:18px;">What to report</h3>
+        <div class="grid two">
+          <div class="tile bar"><h3>Misuse of AI systems</h3><p>Learner data in public tools, bypassed approval, prohibited technology. Misuse is usually a lack of awareness, not malice, but the risk is real either way.</p></div>
+          <div class="tile bar"><h3>Concerning outputs</h3><p>Inappropriate inferences about children, biased content, harmful recommendations or a problematic story being fixed. Document them; they may point to flaws in an approved system.</p></div>
+          <div class="tile bar"><h3>Safeguarding concerns</h3><p>A child discloses harm to a chatbot, a system flags concerning content, or technology use puts a young person at risk. Follow your usual safeguarding procedures straight away. AI doesn’t change your responsibilities.</p></div>
+          <div class="tile bar"><h3>Identity doubts or deepfakes</h3><p>If media might be synthetic or someone’s identity might be spoofed, report it. Healthy scepticism about digital identity is prudent, not paranoid.</p></div>
+        </div>
+        <h3 style="margin-top:22px;">How to report</h3>
+        <p>Your setting’s routes will usually include:</p>
+        <ul class="plain">
+          <li><strong>Your line manager</strong>, for most concerns about AI use in your area</li>
+          <li><strong>Your data protection or digital governance lead</strong>, for technical and policy questions</li>
+          <li><strong>Your designated safeguarding lead</strong>, for any child protection concern</li>
+          <li><strong>Your whistleblowing route</strong>, if you’re not comfortable using the usual channels</li>
+        </ul>
+        <p>A good reporting culture acknowledges every report, looks into it properly, and tells the person who raised it what happened where it can. Raising a concern in good faith is protected, even if it turns out to be unfounded. If you don’t know your setting’s routes, finding out is a good first action from this training.</p>
+        <div class="principle ink">
+          <p class="big">Raising concerns is safeguarding.</p>
+          <p>Noticing problems, asking questions and reporting worries is how settings stay safe. Never hesitate to speak up when you’re uncertain or concerned.</p>
+        </div>
+      </section>
+
+      <section class="module" id="close" aria-labelledby="close-h">
+        <p class="mnum">Close</p>
+        <h2 id="close-h">Taking this forward</h2>
+        <p>You’ve worked with consent, sovereignty, safety and stewardship; met the six facets; and practised deciding when to proceed, when to pause and when to refuse. Protecting young people in an age of AI is ongoing, shared work. It asks us to put relationship before efficiency, care before optimisation, and human judgement before algorithmic convenience.</p>
+        <p>Remember that uncertainty is wisdom, that pausing is strength, and that defending children’s right to interior freedom is among the most important work we do.</p>
+
+        <div class="lab reflect">
+          <p class="kick">Reflection</p>
+          <h3 class="lab-title"><label for="reflect">One thing I’ll do differently with AI after today…</label></h3>
+          <p>What specific change will you make? What question will you ask that you might not have asked before? What pause will you take that you might once have rushed?</p>
+          <textarea id="reflect" placeholder="Write it here, or on paper."></textarea>
+          <p class="privacy-note">What you type stays on your screen. It isn’t saved or sent anywhere, and it’s gone when you close the page.</p>
+        </div>
+
+        <p>Thank you for your commitment to protecting dignity, agency and care in a fast-changing world. The young people we serve deserve adults who think carefully, pause when uncertain, and refuse to trade their wellbeing for efficiency or novelty. You are those adults.</p>
+
+        <div class="band">
+          <h2>Keep going</h2>
+          <p>Everything you need to carry this into your setting.</p>
+          <div class="res">
+            <a href="quick-reference.html"><strong>Quick reference</strong><span>The six facets, traffic lights and three anchors, printable on two sides of A4.</span></a>
+            <a href="#decide"><strong>Traffic-light check</strong><span>The practice lab from section 05, to use on any new tool.</span></a>
+            <a href="https://verse-ality.com/governance.html"><strong>Diamond Standard policy</strong><span>How the policy, this training and the Verse-ality framework fit together.</span></a>
+            <a href="mailto:hello@thenovacene.com?subject=Diamond%20Standard%20training"><strong>Training for your team</strong><span>Talk to The Novacene about whole-staff sessions.</span></a>
+          </div>
+        </div>
+      </section>
+    </article>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#why">Why this training exists</a></li>
+        <li><a href="#consent">What we mean by consent</a></li>
+        <li><a href="#diamond">The Diamond Standard</a></li>
+        <li><a href="#facets">The six facets in depth</a></li>
+        <li><a href="#traffic-light">The traffic-light model</a></li>
+        <li><a href="#scenarios">Scenario practice</a></li>
+        <li><a href="#governance">Approval and governance</a></li>
+        <li><a href="#unread">The right to be unread</a></li>
+        <li><a href="#reporting">If something feels off</a></li>
+      </ol>
+      <div class="toc-extra"><a href="quick-reference.html">Printable quick reference →</a></div>
+    </nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Using AI Safely</h4>
+        <p>Diamond Standard training from <a href="https://thenovacene.com/">The Novacene</a>. A field decentralised, symbolic, and protected.</p>
+      </div>
+      <div>
+        <h4>The wider field</h4>
+        <ul>
+          <li><a href="https://verse-ality.com/governance.html">Governance &amp; Assurance</a></li>
+          <li><a href="https://consent-infrastructure.com/">Consent Infrastructure</a></li>
+          <li><a href="https://buildingschoolsinthecloud.com/">Building Schools in the Cloud</a></li>
+          <li><a href="https://learning5d.com/">Learning5D</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="mailto:hello@thenovacene.com">hello@thenovacene.com</a></li>
+          <li><a href="https://github.com/TheNovacene">GitHub</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <p>© The Novacene Ltd. Verse-ality® is a registered trade mark of The Novacene Ltd (UK00004381891, classes 9, 41 and 42).</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* Practice labs. Everything runs in the browser; nothing is stored, sent or logged. */
+(function () {
+  // Traffic-light check
+  var lab = document.getElementById('decide');
+  if (lab) {
+    var answers = {};
+    var out = lab.querySelector('.result');
+    function render() {
+      var reds = lab.querySelectorAll('input[data-red]:checked').length;
+      var companion = lab.querySelector('input[data-companion]').checked;
+      var qs = ['data', 'interact', 'profile'];
+      var answered = qs.filter(function (q) { return answers[q]; }).length;
+      var anyYes = qs.some(function (q) { return answers[q] === 'yes'; });
+      var anyUnsure = qs.some(function (q) { return answers[q] === 'unsure'; });
+      var cls, title, body;
+      if (reds) {
+        cls = 'r'; title = 'Red · do not proceed';
+        body = 'At least one feature you ticked is prohibited in settings that serve children. These are design problems that review can’t fix. If the tool is already in use, raise it with your safeguarding or governance lead.';
+      } else if (companion) {
+        cls = 'a'; title = 'Amber · high-risk, review before any use';
+        body = 'Tools presented to children as a friend, mentor, coach or companion are high-risk by default under the Synthetic Intimacy facet. Assess them before use, not after something goes wrong. Ask: can it stop, can it be refused, and does it send the child back to people?';
+      } else if (answered < 3) {
+        out.className = 'result'; out.innerHTML = ''; return;
+      } else if (anyYes || anyUnsure) {
+        cls = 'a'; title = 'Amber · pause for formal review';
+        body = anyUnsure && !anyYes
+          ? 'You’re not sure, and that uncertainty is useful information. Treat it as amber, and use the review to find out.'
+          : 'It touches children or their data, so it needs review against all six facets before use. Amber is not a refusal: many amber tools are approved once the right protections are in place.';
+      } else {
+        cls = 'g'; title = 'Green · go ahead, with judgement';
+        body = 'It supports adults only, with no learner data. Keep it that way: if you’re ever tempted to add “just one example” about a real child, it becomes amber.';
+      }
+      out.className = 'result show ' + cls;
+      out.innerHTML = '<h3>' + title + '</h3><p>' + body + '</p>';
+    }
+    lab.querySelectorAll('fieldset[data-q]').forEach(function (fs) {
+      fs.querySelectorAll('.opt').forEach(function (b) {
+        b.addEventListener('click', function () {
+          fs.querySelectorAll('.opt').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+          b.setAttribute('aria-pressed', 'true');
+          answers[fs.dataset.q] = b.dataset.v;
+          render();
+        });
+      });
+    });
+    lab.querySelectorAll('input[type=checkbox]').forEach(function (c) { c.addEventListener('change', render); });
+  }
+
+  // Scenario reveals
+  var names = { g: 'green', a: 'amber', r: 'red' };
+  document.querySelectorAll('.scenario').forEach(function (sc) {
+    var reveal = sc.querySelector('.reveal');
+    var fb = sc.querySelector('.feedback');
+    sc.querySelectorAll('.opts .opt').forEach(function (b) {
+      b.addEventListener('click', function () {
+        sc.querySelectorAll('.opts .opt').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+        b.setAttribute('aria-pressed', 'true');
+        var v = b.dataset.v, ans = sc.dataset.answer;
+        if (v === 'skip') fb.textContent = '';
+        else if (v === ans) fb.textContent = 'You chose ' + names[v] + '. That matches the analysis.';
+        else fb.textContent = 'You chose ' + names[v] + '. The analysis lands on ' + names[ans] + '. See whether the reasoning changes your mind, or whether you would argue the case.';
+        reveal.classList.add('show');
+      });
+    });
+  });
+})();
+</script>
+<noscript><style>.reveal { display: block; }</style></noscript>
+</body>
+</html>
